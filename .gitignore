@@ -17,6 +17,3 @@ venv/
 .vscode/
 .idea/
 
-# Instructor materials
-practice/**/reference/
-practice/**/worksheet/
